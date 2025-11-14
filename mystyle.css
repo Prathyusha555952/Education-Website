@@ -1,0 +1,12 @@
+.line-btm{
+    position: relative;
+}
+.line-btm::after{
+    content:'';
+    width: 50px;
+    height:6px;
+    background-color:rgb(253,0,0);
+    position: absolute;
+    top:30px;
+    left:60px;
+}
